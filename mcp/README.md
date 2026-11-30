@@ -6,7 +6,7 @@ These tools run in the host-side MCP process and do not require the in-game
 bridge to be reachable.
 
 | Tool | Scope | Description |
-|---|---|---|
+| --- | --- | --- |
 | `get_host_status()` | Host | Report host MCP, STS2 process, bridge, launcher, and next actions |
 | `bridge_health()` | Host | Return structured game/bridge health before game-dependent tools |
 | `start_sts2(wait_for_bridge?, timeout_seconds?)` | Host | Launch STS2 if needed and optionally wait for bridge readiness |
@@ -16,7 +16,7 @@ bridge to be reachable.
 ## Singleplayer
 
 | Tool | Scope | Description |
-|---|---|---|
+| --- | --- | --- |
 | `get_game_state(format?)` | General | Get current game state (`markdown` or `json`) |
 | `use_potion(slot, target?)` | General | Use a potion (works in and out of combat) |
 | `discard_potion(slot)` | General | Discard a potion to free up the slot |
@@ -51,7 +51,7 @@ bridge to be reachable.
 All multiplayer tools are prefixed with `mp_`. They route through `/api/v1/multiplayer` and are only available during multiplayer (co-op) runs. The endpoints automatically guard against cross-mode calls.
 
 | Tool | Scope | Description |
-|---|---|---|
+| --- | --- | --- |
 | `mp_get_game_state(format?)` | General | Get multiplayer game state (all players, votes, bids) |
 | `mp_combat_play_card(card_index, target?)` | Combat | Play a card from the local player's hand |
 | `mp_combat_end_turn()` | Combat | Submit end-turn vote (turn ends when all players submit) |

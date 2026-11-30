@@ -16,66 +16,66 @@
           "ENCOUNTER.BYRDONIS_ELITE",
           "ENCOUNTER.PHROG_PARASITE_ELITE",
           "ENCOUNTER.BYGONE_EFFIGY_ELITE",
+          "ENCOUNTER.BYRDONIS_ELITE",
+          "ENCOUNTER.BYGONE_EFFIGY_ELITE",
           "ENCOUNTER.PHROG_PARASITE_ELITE",
           "ENCOUNTER.BYRDONIS_ELITE",
           "ENCOUNTER.BYGONE_EFFIGY_ELITE",
-          "ENCOUNTER.BYRDONIS_ELITE",
-          "ENCOUNTER.PHROG_PARASITE_ELITE",
-          "ENCOUNTER.BYGONE_EFFIGY_ELITE"
+          "ENCOUNTER.PHROG_PARASITE_ELITE"
         ],
         "elite_encounters_visited": 0,
         "event_ids": [
-          "EVENT.CRYSTAL_SPHERE",
-          "EVENT.UNREST_SITE",
-          "EVENT.WOOD_CARVINGS",
-          "EVENT.TABLET_OF_TRUTH",
-          "EVENT.WHISPERING_HOLLOW",
-          "EVENT.MORPHIC_GROVE",
-          "EVENT.AROMA_OF_CHAOS",
-          "EVENT.THE_LEGENDS_WERE_TRUE",
-          "EVENT.SLIPPERY_BRIDGE",
-          "EVENT.ROOM_FULL_OF_CHEESE",
-          "EVENT.BYRDONIS_NEST",
-          "EVENT.WELLSPRING",
-          "EVENT.THIS_OR_THAT",
-          "EVENT.STONE_OF_ALL_TIME",
           "EVENT.JUNGLE_MAZE_ADVENTURE",
-          "EVENT.TEA_MASTER",
-          "EVENT.RANWID_THE_ELDER",
-          "EVENT.FAKE_MERCHANT",
-          "EVENT.DENSE_VEGETATION",
-          "EVENT.SYMBIOTE",
-          "EVENT.SUNKEN_STATUE",
-          "EVENT.SAPPHIRE_SEED",
+          "EVENT.UNREST_SITE",
+          "EVENT.POTION_COURIER",
           "EVENT.RELIC_TRADER",
           "EVENT.WAR_HISTORIAN_REPY",
-          "EVENT.DOLL_ROOM",
-          "EVENT.POTION_COURIER",
-          "EVENT.LUMINOUS_CHOIR",
-          "EVENT.SELF_HELP_BOOK",
-          "EVENT.WELCOME_TO_WONGOS",
+          "EVENT.FAKE_MERCHANT",
+          "EVENT.WHISPERING_HOLLOW",
+          "EVENT.RANWID_THE_ELDER",
+          "EVENT.MORPHIC_GROVE",
+          "EVENT.TEA_MASTER",
+          "EVENT.SLIPPERY_BRIDGE",
+          "EVENT.WELLSPRING",
+          "EVENT.SUNKEN_STATUE",
           "EVENT.THE_FUTURE_OF_POTIONS",
-          "EVENT.BRAIN_LEECH"
+          "EVENT.BYRDONIS_NEST",
+          "EVENT.DENSE_VEGETATION",
+          "EVENT.CRYSTAL_SPHERE",
+          "EVENT.STONE_OF_ALL_TIME",
+          "EVENT.WELCOME_TO_WONGOS",
+          "EVENT.WOOD_CARVINGS",
+          "EVENT.TABLET_OF_TRUTH",
+          "EVENT.THE_LEGENDS_WERE_TRUE",
+          "EVENT.DOLL_ROOM",
+          "EVENT.LUMINOUS_CHOIR",
+          "EVENT.SYMBIOTE",
+          "EVENT.BRAIN_LEECH",
+          "EVENT.SELF_HELP_BOOK",
+          "EVENT.SAPPHIRE_SEED",
+          "EVENT.THIS_OR_THAT",
+          "EVENT.ROOM_FULL_OF_CHEESE",
+          "EVENT.AROMA_OF_CHAOS"
         ],
         "events_visited": 1,
         "normal_encounter_ids": [
-          "ENCOUNTER.FUZZY_WURM_CRAWLER_WEAK",
           "ENCOUNTER.SLIMES_WEAK",
+          "ENCOUNTER.SHRINKER_BEETLE_WEAK",
           "ENCOUNTER.NIBBITS_WEAK",
-          "ENCOUNTER.CUBEX_CONSTRUCT_NORMAL",
-          "ENCOUNTER.RUBY_RAIDERS_NORMAL",
-          "ENCOUNTER.INKLETS_NORMAL",
-          "ENCOUNTER.SNAPPING_JAXFRUIT_NORMAL",
-          "ENCOUNTER.MAWLER_NORMAL",
-          "ENCOUNTER.SLITHERING_STRANGLER_NORMAL",
           "ENCOUNTER.VINE_SHAMBLER_NORMAL",
+          "ENCOUNTER.FOGMOG_NORMAL",
+          "ENCOUNTER.SLITHERING_STRANGLER_NORMAL",
+          "ENCOUNTER.SNAPPING_JAXFRUIT_NORMAL",
+          "ENCOUNTER.INKLETS_NORMAL",
           "ENCOUNTER.FLYCONID_NORMAL",
-          "ENCOUNTER.OVERGROWTH_CRAWLERS",
+          "ENCOUNTER.CUBEX_CONSTRUCT_NORMAL",
           "ENCOUNTER.SLIMES_NORMAL",
           "ENCOUNTER.NIBBITS_NORMAL",
-          "ENCOUNTER.FOGMOG_NORMAL"
+          "ENCOUNTER.OVERGROWTH_CRAWLERS",
+          "ENCOUNTER.RUBY_RAIDERS_NORMAL",
+          "ENCOUNTER.MAWLER_NORMAL"
         ],
-        "normal_encounters_visited": 1,
+        "normal_encounters_visited": 0,
         "second_boss_id": null
       },
       "saved_map": {
@@ -94,174 +94,11 @@
             "children": [
               {
                 "col": 0,
-                "row": 6
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 5
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 1,
-                "row": 7
-              },
-              {
-                "col": 0,
-                "row": 7
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 6
-            },
-            "type": "unknown"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 8
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 7
-            },
-            "type": "rest_site"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 9
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 8
-            },
-            "type": "unknown"
-          },
-          {
-            "children": [
-              {
-                "col": 0,
-                "row": 10
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 9
-            },
-            "type": "treasure"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 11
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 10
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 12
-              },
-              {
-                "col": 1,
-                "row": 12
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 11
-            },
-            "type": "rest_site"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 1,
-                "row": 13
-              },
-              {
-                "col": 0,
-                "row": 13
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 12
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 14
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 13
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 15
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 14
-            },
-            "type": "unknown"
-          },
-          {
-            "children": [
-              {
-                "col": 3,
-                "row": 16
-              }
-            ],
-            "coord": {
-              "col": 0,
-              "row": 15
-            },
-            "type": "rest_site"
-          },
-          {
-            "children": [
-              {
-                "col": 1,
                 "row": 2
               }
             ],
             "coord": {
-              "col": 1,
+              "col": 0,
               "row": 1
             },
             "type": "monster"
@@ -270,149 +107,26 @@
             "can_modify": true,
             "children": [
               {
-                "col": 1,
-                "row": 3
-              },
-              {
-                "col": 2,
+                "col": 0,
                 "row": 3
               }
             ],
             "coord": {
-              "col": 1,
+              "col": 0,
               "row": 2
             },
-            "type": "monster"
+            "type": "unknown"
           },
           {
             "can_modify": true,
             "children": [
               {
-                "col": 1,
+                "col": 0,
                 "row": 4
               }
             ],
             "coord": {
-              "col": 1,
-              "row": 3
-            },
-            "type": "unknown"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 1,
-                "row": 5
-              },
-              {
-                "col": 0,
-                "row": 5
-              }
-            ],
-            "coord": {
-              "col": 1,
-              "row": 4
-            },
-            "type": "unknown"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 6
-              }
-            ],
-            "coord": {
-              "col": 1,
-              "row": 5
-            },
-            "type": "unknown"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 2,
-                "row": 8
-              },
-              {
-                "col": 1,
-                "row": 8
-              }
-            ],
-            "coord": {
-              "col": 1,
-              "row": 7
-            },
-            "type": "elite"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 0,
-                "row": 9
-              }
-            ],
-            "coord": {
-              "col": 1,
-              "row": 8
-            },
-            "type": "unknown"
-          },
-          {
-            "children": [
-              {
-                "col": 0,
-                "row": 10
-              }
-            ],
-            "coord": {
-              "col": 1,
-              "row": 9
-            },
-            "type": "treasure"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 2,
-                "row": 13
-              }
-            ],
-            "coord": {
-              "col": 1,
-              "row": 12
-            },
-            "type": "elite"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 2,
-                "row": 14
-              }
-            ],
-            "coord": {
-              "col": 1,
-              "row": 13
-            },
-            "type": "elite"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 1,
-                "row": 4
-              }
-            ],
-            "coord": {
-              "col": 2,
+              "col": 0,
               "row": 3
             },
             "type": "monster"
@@ -421,108 +135,12 @@
             "can_modify": true,
             "children": [
               {
-                "col": 1,
-                "row": 9
-              }
-            ],
-            "coord": {
-              "col": 2,
-              "row": 8
-            },
-            "type": "shop"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 2,
-                "row": 14
-              }
-            ],
-            "coord": {
-              "col": 2,
-              "row": 13
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 2,
-                "row": 15
-              }
-            ],
-            "coord": {
-              "col": 2,
-              "row": 14
-            },
-            "type": "monster"
-          },
-          {
-            "children": [
-              {
-                "col": 3,
-                "row": 16
-              }
-            ],
-            "coord": {
-              "col": 2,
-              "row": 15
-            },
-            "type": "rest_site"
-          },
-          {
-            "children": [
-              {
-                "col": 3,
-                "row": 2
-              }
-            ],
-            "coord": {
-              "col": 3,
-              "row": 1
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 3,
-                "row": 3
-              }
-            ],
-            "coord": {
-              "col": 3,
-              "row": 2
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 3,
-                "row": 4
-              }
-            ],
-            "coord": {
-              "col": 3,
-              "row": 3
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 3,
+                "col": 0,
                 "row": 5
               }
             ],
             "coord": {
-              "col": 3,
+              "col": 0,
               "row": 4
             },
             "type": "monster"
@@ -531,19 +149,467 @@
             "can_modify": true,
             "children": [
               {
-                "col": 4,
+                "col": 0,
                 "row": 6
               }
             ],
             "coord": {
-              "col": 3,
+              "col": 0,
               "row": 5
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 0,
+                "row": 7
+              }
+            ],
+            "coord": {
+              "col": 0,
+              "row": 6
+            },
+            "type": "rest_site"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 8
+              }
+            ],
+            "coord": {
+              "col": 0,
+              "row": 7
+            },
+            "type": "elite"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 0,
+                "row": 10
+              }
+            ],
+            "coord": {
+              "col": 0,
+              "row": 9
+            },
+            "type": "treasure"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 0,
+                "row": 11
+              }
+            ],
+            "coord": {
+              "col": 0,
+              "row": 10
             },
             "type": "unknown"
           },
           {
             "can_modify": true,
             "children": [
+              {
+                "col": 0,
+                "row": 12
+              }
+            ],
+            "coord": {
+              "col": 0,
+              "row": 11
+            },
+            "type": "unknown"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 13
+              }
+            ],
+            "coord": {
+              "col": 0,
+              "row": 12
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 15
+              }
+            ],
+            "coord": {
+              "col": 0,
+              "row": 14
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 0,
+                "row": 9
+              },
+              {
+                "col": 2,
+                "row": 9
+              }
+            ],
+            "coord": {
+              "col": 1,
+              "row": 8
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 12
+              }
+            ],
+            "coord": {
+              "col": 1,
+              "row": 11
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 14
+              },
+              {
+                "col": 0,
+                "row": 14
+              }
+            ],
+            "coord": {
+              "col": 1,
+              "row": 13
+            },
+            "type": "elite"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 15
+              }
+            ],
+            "coord": {
+              "col": 1,
+              "row": 14
+            },
+            "type": "shop"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 16
+              }
+            ],
+            "coord": {
+              "col": 1,
+              "row": 15
+            },
+            "type": "rest_site"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 2
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 1
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 3
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 2
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 4
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 3
+            },
+            "type": "shop"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 8
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 7
+            },
+            "type": "elite"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 9
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 8
+            },
+            "type": "rest_site"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 10
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 9
+            },
+            "type": "treasure"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 11
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 10
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 12
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 11
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 13
+              },
+              {
+                "col": 2,
+                "row": 13
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 12
+            },
+            "type": "unknown"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 14
+              },
+              {
+                "col": 2,
+                "row": 14
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 13
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 1,
+                "row": 15
+              }
+            ],
+            "coord": {
+              "col": 2,
+              "row": 14
+            },
+            "type": "elite"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 2
+              }
+            ],
+            "coord": {
+              "col": 3,
+              "row": 1
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 3
+              }
+            ],
+            "coord": {
+              "col": 3,
+              "row": 2
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 4
+              }
+            ],
+            "coord": {
+              "col": 3,
+              "row": 3
+            },
+            "type": "unknown"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 4,
+                "row": 5
+              }
+            ],
+            "coord": {
+              "col": 3,
+              "row": 4
+            },
+            "type": "unknown"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 7
+              }
+            ],
+            "coord": {
+              "col": 3,
+              "row": 6
+            },
+            "type": "rest_site"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 9
+              }
+            ],
+            "coord": {
+              "col": 3,
+              "row": 8
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 10
+              },
+              {
+                "col": 4,
+                "row": 10
+              }
+            ],
+            "coord": {
+              "col": 3,
+              "row": 9
+            },
+            "type": "treasure"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 2,
+                "row": 11
+              },
+              {
+                "col": 4,
+                "row": 11
+              },
               {
                 "col": 3,
                 "row": 11
@@ -567,13 +633,17 @@
               "col": 3,
               "row": 11
             },
-            "type": "elite"
+            "type": "monster"
           },
           {
             "can_modify": true,
             "children": [
               {
-                "col": 4,
+                "col": 2,
+                "row": 13
+              },
+              {
+                "col": 3,
                 "row": 13
               }
             ],
@@ -581,19 +651,19 @@
               "col": 3,
               "row": 12
             },
-            "type": "monster"
+            "type": "elite"
           },
           {
             "can_modify": true,
             "children": [
               {
-                "col": 4,
-                "row": 7
+                "col": 3,
+                "row": 14
               }
             ],
             "coord": {
-              "col": 4,
-              "row": 6
+              "col": 3,
+              "row": 13
             },
             "type": "unknown"
           },
@@ -601,195 +671,18 @@
             "can_modify": true,
             "children": [
               {
-                "col": 5,
-                "row": 8
-              },
-              {
-                "col": 4,
-                "row": 8
-              }
-            ],
-            "coord": {
-              "col": 4,
-              "row": 7
-            },
-            "type": "rest_site"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 4,
-                "row": 9
-              }
-            ],
-            "coord": {
-              "col": 4,
-              "row": 8
-            },
-            "type": "elite"
-          },
-          {
-            "children": [
-              {
                 "col": 3,
-                "row": 10
-              },
-              {
-                "col": 5,
-                "row": 10
-              }
-            ],
-            "coord": {
-              "col": 4,
-              "row": 9
-            },
-            "type": "treasure"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 4,
-                "row": 14
-              }
-            ],
-            "coord": {
-              "col": 4,
-              "row": 13
-            },
-            "type": "elite"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 5,
                 "row": 15
               }
             ],
             "coord": {
-              "col": 4,
+              "col": 3,
               "row": 14
-            },
-            "type": "monster"
-          },
-          {
-            "children": [
-              {
-                "col": 6,
-                "row": 2
-              },
-              {
-                "col": 5,
-                "row": 2
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 1
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 5,
-                "row": 3
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 2
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 6,
-                "row": 4
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 3
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 4,
-                "row": 6
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 5
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 6,
-                "row": 7
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 6
-            },
-            "type": "rest_site"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 4,
-                "row": 9
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 8
-            },
-            "type": "monster"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 6,
-                "row": 11
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 10
             },
             "type": "elite"
           },
           {
             "can_modify": true,
-            "children": [
-              {
-                "col": 6,
-                "row": 13
-              }
-            ],
-            "coord": {
-              "col": 5,
-              "row": 12
-            },
-            "type": "rest_site"
-          },
-          {
             "children": [
               {
                 "col": 3,
@@ -797,7 +690,7 @@
               }
             ],
             "coord": {
-              "col": 5,
+              "col": 3,
               "row": 15
             },
             "type": "rest_site"
@@ -806,44 +699,26 @@
             "can_modify": true,
             "children": [
               {
-                "col": 6,
-                "row": 3
-              }
-            ],
-            "coord": {
-              "col": 6,
-              "row": 2
-            },
-            "type": "unknown"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 6,
-                "row": 4
-              }
-            ],
-            "coord": {
-              "col": 6,
-              "row": 3
-            },
-            "type": "shop"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
                 "col": 5,
-                "row": 5
-              },
+                "row": 2
+              }
+            ],
+            "coord": {
+              "col": 4,
+              "row": 1
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
               {
-                "col": 6,
+                "col": 4,
                 "row": 5
               }
             ],
             "coord": {
-              "col": 6,
+              "col": 4,
               "row": 4
             },
             "type": "monster"
@@ -856,41 +731,13 @@
                 "row": 6
               },
               {
-                "col": 6,
+                "col": 3,
                 "row": 6
               }
             ],
             "coord": {
-              "col": 6,
+              "col": 4,
               "row": 5
-            },
-            "type": "unknown"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 6,
-                "row": 7
-              }
-            ],
-            "coord": {
-              "col": 6,
-              "row": 6
-            },
-            "type": "elite"
-          },
-          {
-            "can_modify": true,
-            "children": [
-              {
-                "col": 6,
-                "row": 8
-              }
-            ],
-            "coord": {
-              "col": 6,
-              "row": 7
             },
             "type": "monster"
           },
@@ -898,48 +745,49 @@
             "can_modify": true,
             "children": [
               {
-                "col": 6,
+                "col": 3,
+                "row": 8
+              }
+            ],
+            "coord": {
+              "col": 4,
+              "row": 7
+            },
+            "type": "rest_site"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
                 "row": 9
               }
             ],
             "coord": {
-              "col": 6,
+              "col": 4,
               "row": 8
             },
-            "type": "rest_site"
-          },
-          {
-            "children": [
-              {
-                "col": 6,
-                "row": 10
-              }
-            ],
-            "coord": {
-              "col": 6,
-              "row": 9
-            },
-            "type": "treasure"
+            "type": "monster"
           },
           {
             "can_modify": true,
             "children": [
               {
-                "col": 6,
+                "col": 4,
                 "row": 11
               }
             ],
             "coord": {
-              "col": 6,
+              "col": 4,
               "row": 10
             },
-            "type": "rest_site"
+            "type": "monster"
           },
           {
             "can_modify": true,
             "children": [
               {
-                "col": 6,
+                "col": 3,
                 "row": 12
               },
               {
@@ -948,8 +796,50 @@
               }
             ],
             "coord": {
-              "col": 6,
+              "col": 4,
               "row": 11
+            },
+            "type": "unknown"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 5,
+                "row": 3
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 2
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 4,
+                "row": 4
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 3
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 4,
+                "row": 5
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 4
             },
             "type": "shop"
           },
@@ -957,13 +847,17 @@
             "can_modify": true,
             "children": [
               {
-                "col": 6,
-                "row": 13
+                "col": 5,
+                "row": 7
+              },
+              {
+                "col": 4,
+                "row": 7
               }
             ],
             "coord": {
-              "col": 6,
-              "row": 12
+              "col": 5,
+              "row": 6
             },
             "type": "monster"
           },
@@ -971,15 +865,93 @@
             "can_modify": true,
             "children": [
               {
+                "col": 4,
+                "row": 8
+              },
+              {
+                "col": 5,
+                "row": 8
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 7
+            },
+            "type": "unknown"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 5,
+                "row": 9
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 8
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 5,
+                "row": 10
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 9
+            },
+            "type": "treasure"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 4,
+                "row": 11
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 10
+            },
+            "type": "elite"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
                 "col": 6,
+                "row": 13
+              },
+              {
+                "col": 5,
+                "row": 13
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 12
+            },
+            "type": "rest_site"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 5,
                 "row": 14
               }
             ],
             "coord": {
-              "col": 6,
+              "col": 5,
               "row": 13
             },
-            "type": "monster"
+            "type": "unknown"
           },
           {
             "can_modify": true,
@@ -990,17 +962,91 @@
               }
             ],
             "coord": {
-              "col": 6,
+              "col": 5,
               "row": 14
             },
             "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 3,
+                "row": 16
+              }
+            ],
+            "coord": {
+              "col": 5,
+              "row": 15
+            },
+            "type": "rest_site"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 6,
+                "row": 2
+              }
+            ],
+            "coord": {
+              "col": 6,
+              "row": 1
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 6,
+                "row": 3
+              }
+            ],
+            "coord": {
+              "col": 6,
+              "row": 2
+            },
+            "type": "monster"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 5,
+                "row": 4
+              }
+            ],
+            "coord": {
+              "col": 6,
+              "row": 3
+            },
+            "type": "unknown"
+          },
+          {
+            "can_modify": true,
+            "children": [
+              {
+                "col": 5,
+                "row": 14
+              }
+            ],
+            "coord": {
+              "col": 6,
+              "row": 13
+            },
+            "type": "elite"
           }
         ],
         "start": {
           "can_modify": true,
           "children": [
             {
-              "col": 1,
+              "col": 0,
+              "row": 1
+            },
+            {
+              "col": 2,
               "row": 1
             },
             {
@@ -1008,7 +1054,11 @@
               "row": 1
             },
             {
-              "col": 5,
+              "col": 4,
+              "row": 1
+            },
+            {
+              "col": 6,
               "row": 1
             }
           ],
@@ -1020,15 +1070,23 @@
         },
         "start_coords": [
           {
-            "col": 1,
-            "row": 1
-          },
-          {
-            "col": 5,
+            "col": 0,
             "row": 1
           },
           {
             "col": 3,
+            "row": 1
+          },
+          {
+            "col": 2,
+            "row": 1
+          },
+          {
+            "col": 6,
+            "row": 1
+          },
+          {
+            "col": 4,
             "row": 1
           }
         ],
@@ -1038,73 +1096,73 @@
     {
       "id": "ACT.HIVE",
       "rooms": {
-        "ancient_id": "EVENT.OROBAS",
+        "ancient_id": "EVENT.TEZCATARA",
         "boss_encounters_visited": 0,
-        "boss_id": "ENCOUNTER.KNOWLEDGE_DEMON_BOSS",
+        "boss_id": "ENCOUNTER.KAISER_CRAB_BOSS",
         "elite_encounter_ids": [
           "ENCOUNTER.ENTOMANCER_ELITE",
           "ENCOUNTER.INFESTED_PRISMS_ELITE",
           "ENCOUNTER.DECIMILLIPEDE_ELITE",
+          "ENCOUNTER.INFESTED_PRISMS_ELITE",
+          "ENCOUNTER.ENTOMANCER_ELITE",
+          "ENCOUNTER.DECIMILLIPEDE_ELITE",
           "ENCOUNTER.ENTOMANCER_ELITE",
           "ENCOUNTER.DECIMILLIPEDE_ELITE",
           "ENCOUNTER.INFESTED_PRISMS_ELITE",
           "ENCOUNTER.ENTOMANCER_ELITE",
-          "ENCOUNTER.DECIMILLIPEDE_ELITE",
           "ENCOUNTER.INFESTED_PRISMS_ELITE",
           "ENCOUNTER.DECIMILLIPEDE_ELITE",
-          "ENCOUNTER.INFESTED_PRISMS_ELITE",
           "ENCOUNTER.ENTOMANCER_ELITE",
-          "ENCOUNTER.INFESTED_PRISMS_ELITE",
           "ENCOUNTER.DECIMILLIPEDE_ELITE",
-          "ENCOUNTER.ENTOMANCER_ELITE"
+          "ENCOUNTER.INFESTED_PRISMS_ELITE"
         ],
         "elite_encounters_visited": 0,
         "event_ids": [
-          "EVENT.ZEN_WEAVER",
-          "EVENT.AMALGAMATOR",
-          "EVENT.COLORFUL_PHILOSOPHERS",
-          "EVENT.RANWID_THE_ELDER",
-          "EVENT.POTION_COURIER",
-          "EVENT.THIS_OR_THAT",
-          "EVENT.WELCOME_TO_WONGOS",
-          "EVENT.TEA_MASTER",
-          "EVENT.THE_LEGENDS_WERE_TRUE",
-          "EVENT.SLIPPERY_BRIDGE",
-          "EVENT.ROOM_FULL_OF_CHEESE",
-          "EVENT.CRYSTAL_SPHERE",
-          "EVENT.FAKE_MERCHANT",
-          "EVENT.BRAIN_LEECH",
-          "EVENT.WAR_HISTORIAN_REPY",
-          "EVENT.FIELD_OF_MAN_SIZED_HOLES",
-          "EVENT.COLOSSAL_FLOWER",
-          "EVENT.INFESTED_AUTOMATON",
+          "EVENT.SELF_HELP_BOOK",
           "EVENT.SYMBIOTE",
-          "EVENT.SPIRIT_GRAFTER",
+          "EVENT.INFESTED_AUTOMATON",
+          "EVENT.WAR_HISTORIAN_REPY",
+          "EVENT.THIS_OR_THAT",
           "EVENT.DOLL_ROOM",
-          "EVENT.THE_FUTURE_OF_POTIONS",
-          "EVENT.LOST_WISP",
-          "EVENT.STONE_OF_ALL_TIME",
+          "EVENT.ZEN_WEAVER",
+          "EVENT.COLOSSAL_FLOWER",
+          "EVENT.TEA_MASTER",
+          "EVENT.POTION_COURIER",
+          "EVENT.SPIRIT_GRAFTER",
+          "EVENT.WELCOME_TO_WONGOS",
+          "EVENT.COLORFUL_PHILOSOPHERS",
+          "EVENT.SLIPPERY_BRIDGE",
           "EVENT.THE_LANTERN_KEY",
-          "EVENT.BUGSLAYER",
+          "EVENT.THE_LEGENDS_WERE_TRUE",
           "EVENT.RELIC_TRADER",
-          "EVENT.SELF_HELP_BOOK"
+          "EVENT.STONE_OF_ALL_TIME",
+          "EVENT.BRAIN_LEECH",
+          "EVENT.LOST_WISP",
+          "EVENT.RANWID_THE_ELDER",
+          "EVENT.FIELD_OF_MAN_SIZED_HOLES",
+          "EVENT.AMALGAMATOR",
+          "EVENT.THE_FUTURE_OF_POTIONS",
+          "EVENT.BUGSLAYER",
+          "EVENT.ROOM_FULL_OF_CHEESE",
+          "EVENT.FAKE_MERCHANT",
+          "EVENT.CRYSTAL_SPHERE"
         ],
         "events_visited": 0,
         "normal_encounter_ids": [
+          "ENCOUNTER.BOWLBUGS_WEAK",
           "ENCOUNTER.THIEVING_HOPPER_WEAK",
-          "ENCOUNTER.EXOSKELETONS_WEAK",
           "ENCOUNTER.MYTES_NORMAL",
-          "ENCOUNTER.EXOSKELETONS_NORMAL",
-          "ENCOUNTER.BOWLBUGS_NORMAL",
-          "ENCOUNTER.SPINY_TOAD_NORMAL",
           "ENCOUNTER.SLUMBERING_BEETLE_NORMAL",
-          "ENCOUNTER.THE_OBSCURA_NORMAL",
-          "ENCOUNTER.OVICOPTER_NORMAL",
           "ENCOUNTER.CHOMPERS_NORMAL",
-          "ENCOUNTER.LOUSE_PROGENITOR_NORMAL",
+          "ENCOUNTER.OVICOPTER_NORMAL",
+          "ENCOUNTER.SPINY_TOAD_NORMAL",
           "ENCOUNTER.HUNTER_KILLER_NORMAL",
+          "ENCOUNTER.BOWLBUGS_NORMAL",
           "ENCOUNTER.LOUSE_PROGENITOR_NORMAL",
-          "ENCOUNTER.EXOSKELETONS_NORMAL"
+          "ENCOUNTER.EXOSKELETONS_NORMAL",
+          "ENCOUNTER.THE_OBSCURA_NORMAL",
+          "ENCOUNTER.EXOSKELETONS_NORMAL",
+          "ENCOUNTER.HUNTER_KILLER_NORMAL"
         ],
         "normal_encounters_visited": 0,
         "second_boss_id": null
@@ -1118,8 +1176,8 @@
         "boss_id": "ENCOUNTER.QUEEN_BOSS",
         "elite_encounter_ids": [
           "ENCOUNTER.SOUL_NEXUS_ELITE",
-          "ENCOUNTER.MECHA_KNIGHT_ELITE",
           "ENCOUNTER.KNIGHTS_ELITE",
+          "ENCOUNTER.MECHA_KNIGHT_ELITE",
           "ENCOUNTER.SOUL_NEXUS_ELITE",
           "ENCOUNTER.MECHA_KNIGHT_ELITE",
           "ENCOUNTER.KNIGHTS_ELITE",
@@ -1135,46 +1193,46 @@
         ],
         "elite_encounters_visited": 0,
         "event_ids": [
-          "EVENT.SYMBIOTE",
-          "EVENT.BATTLEWORN_DUMMY",
-          "EVENT.POTION_COURIER",
           "EVENT.THE_LEGENDS_WERE_TRUE",
-          "EVENT.SLIPPERY_BRIDGE",
           "EVENT.THE_FUTURE_OF_POTIONS",
           "EVENT.TEA_MASTER",
-          "EVENT.WAR_HISTORIAN_REPY",
-          "EVENT.ROOM_FULL_OF_CHEESE",
-          "EVENT.RELIC_TRADER",
-          "EVENT.TINKER_TIME",
-          "EVENT.THIS_OR_THAT",
-          "EVENT.WELCOME_TO_WONGOS",
+          "EVENT.POTION_COURIER",
           "EVENT.GRAVE_OF_THE_FORGOTTEN",
+          "EVENT.REFLECTIONS",
+          "EVENT.CRYSTAL_SPHERE",
+          "EVENT.SYMBIOTE",
           "EVENT.RANWID_THE_ELDER",
-          "EVENT.SELF_HELP_BOOK",
-          "EVENT.TRIAL",
           "EVENT.FAKE_MERCHANT",
+          "EVENT.WAR_HISTORIAN_REPY",
+          "EVENT.THIS_OR_THAT",
+          "EVENT.RELIC_TRADER",
           "EVENT.DOLL_ROOM",
           "EVENT.ROUND_TEA_PARTY",
-          "EVENT.CRYSTAL_SPHERE",
+          "EVENT.BATTLEWORN_DUMMY",
           "EVENT.STONE_OF_ALL_TIME",
-          "EVENT.REFLECTIONS",
+          "EVENT.TINKER_TIME",
+          "EVENT.ROOM_FULL_OF_CHEESE",
+          "EVENT.SELF_HELP_BOOK",
+          "EVENT.SLIPPERY_BRIDGE",
+          "EVENT.TRIAL",
+          "EVENT.WELCOME_TO_WONGOS",
           "EVENT.BRAIN_LEECH",
           "EVENT.HUNGRY_FOR_MUSHROOMS"
         ],
         "events_visited": 0,
         "normal_encounter_ids": [
-          "ENCOUNTER.DEVOTED_SCULPTOR_WEAK",
           "ENCOUNTER.TURRET_OPERATOR_WEAK",
-          "ENCOUNTER.THE_LOST_AND_FORGOTTEN_NORMAL",
-          "ENCOUNTER.SCROLLS_OF_BITING_NORMAL",
+          "ENCOUNTER.SCROLLS_OF_BITING_WEAK",
           "ENCOUNTER.CONSTRUCT_MENAGERIE_NORMAL",
-          "ENCOUNTER.AXEBOTS_NORMAL",
-          "ENCOUNTER.FROG_KNIGHT_NORMAL",
-          "ENCOUNTER.OWL_MAGISTRATE_NORMAL",
-          "ENCOUNTER.GLOBE_HEAD_NORMAL",
           "ENCOUNTER.FABRICATOR_NORMAL",
-          "ENCOUNTER.SLIMED_BERSERKER_NORMAL",
           "ENCOUNTER.THE_LOST_AND_FORGOTTEN_NORMAL",
+          "ENCOUNTER.GLOBE_HEAD_NORMAL",
+          "ENCOUNTER.FROG_KNIGHT_NORMAL",
+          "ENCOUNTER.AXEBOTS_NORMAL",
+          "ENCOUNTER.OWL_MAGISTRATE_NORMAL",
+          "ENCOUNTER.SCROLLS_OF_BITING_NORMAL",
+          "ENCOUNTER.SLIMED_BERSERKER_NORMAL",
+          "ENCOUNTER.CONSTRUCT_MENAGERIE_NORMAL",
           "ENCOUNTER.FROG_KNIGHT_NORMAL"
         ],
         "normal_encounters_visited": 0,
@@ -1197,9 +1255,9 @@
           {
             "ancient_choice": [
               {
-                "TextKey": "PHIAL_HOLSTER",
+                "TextKey": "LOST_COFFER",
                 "title": {
-                  "key": "PHIAL_HOLSTER.title",
+                  "key": "LOST_COFFER.title",
                   "table": "relics"
                 },
                 "was_chosen": false
@@ -1213,43 +1271,31 @@
                 "was_chosen": false
               },
               {
-                "TextKey": "HEFTY_TABLET",
+                "TextKey": "PRECARIOUS_SHEARS",
                 "title": {
-                  "key": "HEFTY_TABLET.title",
+                  "key": "PRECARIOUS_SHEARS.title",
                   "table": "relics"
                 },
                 "was_chosen": true
               }
             ],
-            "card_choices": [
+            "cards_removed": [
               {
-                "card": {
-                  "id": "CARD.SPINNER"
-                },
-                "was_picked": false
+                "floor_added_to_deck": 1,
+                "id": "CARD.DEFEND_SILENT"
               },
               {
-                "card": {
-                  "id": "CARD.ECHO_FORM"
-                },
-                "was_picked": false
-              }
-            ],
-            "cards_gained": [
-              {
-                "id": "CARD.SIGNAL_BOOST"
-              },
-              {
-                "id": "CARD.INJURY"
+                "floor_added_to_deck": 1,
+                "id": "CARD.STRIKE_SILENT"
               }
             ],
             "current_gold": 99,
-            "current_hp": 60,
-            "damage_taken": 0,
+            "current_hp": 40,
+            "damage_taken": 16,
             "event_choices": [
               {
                 "title": {
-                  "key": "HEFTY_TABLET.title",
+                  "key": "PRECARIOUS_SHEARS.title",
                   "table": "relics"
                 }
               }
@@ -1258,14 +1304,14 @@
             "gold_lost": 0,
             "gold_spent": 0,
             "gold_stolen": 0,
-            "hp_healed": 60,
-            "max_hp": 75,
+            "hp_healed": 56,
+            "max_hp": 70,
             "max_hp_gained": 0,
             "max_hp_lost": 0,
             "player_id": 1,
             "relic_choices": [
               {
-                "choice": "RELIC.HEFTY_TABLET",
+                "choice": "RELIC.PRECARIOUS_SHEARS",
                 "was_picked": true
               }
             ]
@@ -1278,70 +1324,11 @@
             "turns_taken": 0
           }
         ]
-      },
-      {
-        "map_point_type": "monster",
-        "player_stats": [
-          {
-            "card_choices": [
-              {
-                "card": {
-                  "id": "CARD.HOLOGRAM"
-                },
-                "was_picked": false
-              },
-              {
-                "card": {
-                  "id": "CARD.BALL_LIGHTNING"
-                },
-                "was_picked": false
-              },
-              {
-                "card": {
-                  "id": "CARD.BULK_UP"
-                },
-                "was_picked": false
-              }
-            ],
-            "cards_removed": [
-              {
-                "floor_added_to_deck": 1,
-                "id": "CARD.SIGNAL_BOOST"
-              },
-              {
-                "floor_added_to_deck": 1,
-                "id": "CARD.INJURY"
-              }
-            ],
-            "current_gold": 99,
-            "current_hp": 60,
-            "damage_taken": 0,
-            "gold_gained": 0,
-            "gold_lost": 0,
-            "gold_spent": 0,
-            "gold_stolen": 0,
-            "hp_healed": 0,
-            "max_hp": 75,
-            "max_hp_gained": 0,
-            "max_hp_lost": 0,
-            "player_id": 1
-          }
-        ],
-        "rooms": [
-          {
-            "model_id": "ENCOUNTER.FUZZY_WURM_CRAWLER_WEAK",
-            "monster_ids": [
-              "MONSTER.FUZZY_WURM_CRAWLER"
-            ],
-            "room_type": "monster",
-            "turns_taken": 1
-          }
-        ]
       }
     ]
   ],
   "modifiers": [],
-  "num_reloads": 0,
+  "num_reloads": 1,
   "odds": {
     "unknown_map_point_elite_odds_value": -1,
     "unknown_map_point_monster_odds_value": 0.1,
@@ -1351,212 +1338,212 @@
   "platform_type": "steam",
   "players": [
     {
-      "base_orb_slot_count": 3,
-      "character_id": "CHARACTER.DEFECT",
-      "current_hp": 60,
+      "base_orb_slot_count": 0,
+      "character_id": "CHARACTER.SILENT",
+      "current_hp": 40,
       "deck": [
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.STRIKE_DEFECT"
+          "id": "CARD.STRIKE_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.STRIKE_DEFECT"
+          "id": "CARD.STRIKE_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.STRIKE_DEFECT"
+          "id": "CARD.STRIKE_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.STRIKE_DEFECT"
+          "id": "CARD.STRIKE_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.DEFEND_DEFECT"
+          "id": "CARD.DEFEND_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.DEFEND_DEFECT"
+          "id": "CARD.DEFEND_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.DEFEND_DEFECT"
+          "id": "CARD.DEFEND_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.DEFEND_DEFECT"
+          "id": "CARD.DEFEND_SILENT"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.ZAP"
+          "id": "CARD.NEUTRALIZE"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "CARD.DUALCAST"
+          "id": "CARD.SURVIVOR"
         }
       ],
       "extra_fields": {},
       "gold": 99,
       "max_energy": 3,
-      "max_hp": 75,
+      "max_hp": 70,
       "max_potion_slot_count": 2,
       "net_id": 1,
       "odds": {
-        "card_rarity_odds_value": -0.02,
-        "potion_reward_odds_value": 0.5
+        "card_rarity_odds_value": -0.05,
+        "potion_reward_odds_value": 0.4
       },
       "relic_grab_bag": {
         "relic_id_lists": {
           "uncommon": [
-            "RELIC.LETTER_OPENER",
-            "RELIC.SPARKLING_ROUGE",
-            "RELIC.PANTOGRAPH",
-            "RELIC.MERCURY_HOURGLASS",
-            "RELIC.TINY_MAILBOX",
-            "RELIC.ORICHALCUM",
-            "RELIC.AKABEKO",
-            "RELIC.ORNAMENTAL_FAN",
-            "RELIC.ETERNAL_FEATHER",
-            "RELIC.VAMBRACE",
-            "RELIC.SYMBIOTIC_VIRUS",
-            "RELIC.GREMLIN_HORN",
-            "RELIC.PEAR",
-            "RELIC.LASTING_CANDY",
-            "RELIC.CANDELABRA",
-            "RELIC.GOLD_PLATED_CABLES",
-            "RELIC.PERMAFROST",
             "RELIC.RIPPLE_BASIN",
-            "RELIC.STONE_CRACKER",
-            "RELIC.TUNING_FORK",
-            "RELIC.PLANISPHERE",
-            "RELIC.KUSARIGAMA",
-            "RELIC.JOSS_PAPER",
+            "RELIC.ORICHALCUM",
+            "RELIC.PANTOGRAPH",
+            "RELIC.PEAR",
+            "RELIC.MERCURY_HOURGLASS",
+            "RELIC.LETTER_OPENER",
             "RELIC.PARRYING_SHIELD",
-            "RELIC.PETRIFIED_TOAD",
-            "RELIC.LUCKY_FYSH",
-            "RELIC.HORN_CLEAT",
-            "RELIC.MINIATURE_CANNON",
-            "RELIC.PEN_NIB",
-            "RELIC.NUNCHAKU",
+            "RELIC.ETERNAL_FEATHER",
             "RELIC.REPTILE_TRINKET",
-            "RELIC.BOWLER_HAT"
+            "RELIC.TINY_MAILBOX",
+            "RELIC.LASTING_CANDY",
+            "RELIC.HORN_CLEAT",
+            "RELIC.KUSARIGAMA",
+            "RELIC.GREMLIN_HORN",
+            "RELIC.STONE_CRACKER",
+            "RELIC.PETRIFIED_TOAD",
+            "RELIC.TWISTED_FUNNEL",
+            "RELIC.BOWLER_HAT",
+            "RELIC.LUCKY_FYSH",
+            "RELIC.ORNAMENTAL_FAN",
+            "RELIC.PLANISPHERE",
+            "RELIC.AKABEKO",
+            "RELIC.VAMBRACE",
+            "RELIC.JOSS_PAPER",
+            "RELIC.NUNCHAKU",
+            "RELIC.MINIATURE_CANNON",
+            "RELIC.PERMAFROST",
+            "RELIC.SPARKLING_ROUGE",
+            "RELIC.TUNING_FORK",
+            "RELIC.TINGSHA",
+            "RELIC.CANDELABRA",
+            "RELIC.PEN_NIB"
           ],
           "common": [
-            "RELIC.JUZU_BRACELET",
-            "RELIC.GORGET",
-            "RELIC.RED_MASK",
-            "RELIC.AMETHYST_AUBERGINE",
-            "RELIC.REGAL_PILLOW",
-            "RELIC.POTION_BELT",
-            "RELIC.BAG_OF_PREPARATION",
-            "RELIC.HAPPY_FLOWER",
-            "RELIC.MEAL_TICKET",
-            "RELIC.WAR_PAINT",
             "RELIC.BOOK_OF_FIVE_RINGS",
-            "RELIC.WHETSTONE",
-            "RELIC.ODDLY_SMOOTH_STONE",
-            "RELIC.BAG_OF_MARBLES",
-            "RELIC.BRONZE_SCALES",
-            "RELIC.DATA_DISK",
-            "RELIC.FESTIVE_POPPER",
-            "RELIC.VENERABLE_TEA_SET",
             "RELIC.LANTERN",
-            "RELIC.PENDULUM",
-            "RELIC.CENTENNIAL_PUZZLE",
-            "RELIC.ANCHOR",
+            "RELIC.VAJRA",
+            "RELIC.BAG_OF_PREPARATION",
+            "RELIC.JUZU_BRACELET",
             "RELIC.BLOOD_VIAL",
-            "RELIC.STRAWBERRY",
             "RELIC.STRIKE_DUMMY",
-            "RELIC.VAJRA"
+            "RELIC.FESTIVE_POPPER",
+            "RELIC.WAR_PAINT",
+            "RELIC.MEAL_TICKET",
+            "RELIC.SNECKO_SKULL",
+            "RELIC.REGAL_PILLOW",
+            "RELIC.STRAWBERRY",
+            "RELIC.GORGET",
+            "RELIC.HAPPY_FLOWER",
+            "RELIC.VENERABLE_TEA_SET",
+            "RELIC.AMETHYST_AUBERGINE",
+            "RELIC.BRONZE_SCALES",
+            "RELIC.POTION_BELT",
+            "RELIC.WHETSTONE",
+            "RELIC.CENTENNIAL_PUZZLE",
+            "RELIC.RED_MASK",
+            "RELIC.BAG_OF_MARBLES",
+            "RELIC.ODDLY_SMOOTH_STONE",
+            "RELIC.PENDULUM",
+            "RELIC.ANCHOR"
           ],
           "rare": [
-            "RELIC.STONE_CALENDAR",
-            "RELIC.CLOAK_CLASP",
+            "RELIC.WHITE_BEAST_STATUE",
+            "RELIC.TUNGSTEN_ROD",
+            "RELIC.MOLTEN_EGG",
+            "RELIC.VEXING_PUZZLEBOX",
+            "RELIC.TOXIC_EGG",
+            "RELIC.SHOVEL",
             "RELIC.GIRYA",
+            "RELIC.RAINBOW_RING",
+            "RELIC.STONE_CALENDAR",
+            "RELIC.PAPER_KRANE",
+            "RELIC.BELLOWS",
+            "RELIC.RAZOR_TOOTH",
+            "RELIC.MEAT_ON_THE_BONE",
+            "RELIC.BEATING_REMNANT",
+            "RELIC.HELICAL_DART",
+            "RELIC.UNCEASING_TOP",
+            "RELIC.MUMMIFIED_HAND",
+            "RELIC.ART_OF_WAR",
+            "RELIC.WHITE_STAR",
+            "RELIC.ICE_CREAM",
+            "RELIC.POCKETWATCH",
+            "RELIC.GAMBLING_CHIP",
+            "RELIC.CLOAK_CLASP",
+            "RELIC.TOUGH_BANDAGES",
+            "RELIC.UNSETTLING_LAMP",
+            "RELIC.INTIMIDATING_HELMET",
+            "RELIC.CHANDELIER",
+            "RELIC.MANGO",
             "RELIC.THE_COURIER",
             "RELIC.PRAYER_WHEEL",
-            "RELIC.RAZOR_TOOTH",
-            "RELIC.VEXING_PUZZLEBOX",
-            "RELIC.RAINBOW_RING",
-            "RELIC.POWER_CELL",
-            "RELIC.UNSETTLING_LAMP",
-            "RELIC.SHOVEL",
-            "RELIC.MUMMIFIED_HAND",
-            "RELIC.STURDY_CLAMP",
-            "RELIC.GAMBLING_CHIP",
-            "RELIC.POCKETWATCH",
-            "RELIC.MANGO",
-            "RELIC.INTIMIDATING_HELMET",
-            "RELIC.KUNAI",
-            "RELIC.CHANDELIER",
-            "RELIC.TUNGSTEN_ROD",
-            "RELIC.WHITE_BEAST_STATUE",
-            "RELIC.ICE_CREAM",
-            "RELIC.MOLTEN_EGG",
-            "RELIC.ART_OF_WAR",
             "RELIC.GAME_PIECE",
-            "RELIC.BELLOWS",
-            "RELIC.CAPTAINS_WHEEL",
-            "RELIC.METRONOME",
-            "RELIC.UNCEASING_TOP",
-            "RELIC.OLD_COIN",
-            "RELIC.MEAT_ON_THE_BONE",
             "RELIC.FROZEN_EGG",
-            "RELIC.TOXIC_EGG",
-            "RELIC.EMOTION_CHIP",
-            "RELIC.LIZARD_TAIL",
+            "RELIC.STURDY_CLAMP",
+            "RELIC.CAPTAINS_WHEEL",
             "RELIC.SHURIKEN",
-            "RELIC.BEATING_REMNANT",
-            "RELIC.WHITE_STAR"
+            "RELIC.OLD_COIN",
+            "RELIC.KUNAI",
+            "RELIC.LIZARD_TAIL"
           ],
           "shop": [
-            "RELIC.DINGY_RUG",
-            "RELIC.PUNCH_DAGGER",
-            "RELIC.KIFUDA",
-            "RELIC.RUNIC_CAPACITOR",
-            "RELIC.WING_CHARM",
-            "RELIC.BURNING_STICKS",
-            "RELIC.LEES_WAFFLE",
-            "RELIC.GHOST_SEED",
-            "RELIC.ORRERY",
-            "RELIC.MYSTIC_LIGHTER",
-            "RELIC.RINGING_TRIANGLE",
-            "RELIC.CHEMICAL_X",
-            "RELIC.BELT_BUCKLE",
-            "RELIC.SLING_OF_COURAGE",
-            "RELIC.GNARLED_HAMMER",
-            "RELIC.TOOLBOX",
-            "RELIC.BREAD",
-            "RELIC.DOLLYS_MIRROR",
-            "RELIC.CAULDRON",
-            "RELIC.ROYAL_STAMP",
-            "RELIC.LAVA_LAMP",
-            "RELIC.THE_ABACUS",
-            "RELIC.SCREAMING_FLAGON",
             "RELIC.MINIATURE_TENT",
+            "RELIC.WING_CHARM",
+            "RELIC.CHEMICAL_X",
+            "RELIC.BREAD",
+            "RELIC.NINJA_SCROLL",
+            "RELIC.PUNCH_DAGGER",
+            "RELIC.LEES_WAFFLE",
+            "RELIC.RINGING_TRIANGLE",
+            "RELIC.DRAGON_FRUIT",
+            "RELIC.SCREAMING_FLAGON",
+            "RELIC.LAVA_LAMP",
+            "RELIC.BURNING_STICKS",
+            "RELIC.ROYAL_STAMP",
             "RELIC.MEMBERSHIP_CARD",
-            "RELIC.DRAGON_FRUIT"
+            "RELIC.GHOST_SEED",
+            "RELIC.MYSTIC_LIGHTER",
+            "RELIC.THE_ABACUS",
+            "RELIC.ORRERY",
+            "RELIC.KIFUDA",
+            "RELIC.TOOLBOX",
+            "RELIC.BELT_BUCKLE",
+            "RELIC.GNARLED_HAMMER",
+            "RELIC.SLING_OF_COURAGE",
+            "RELIC.DINGY_RUG",
+            "RELIC.DOLLYS_MIRROR",
+            "RELIC.CAULDRON"
           ]
         }
       },
       "relics": [
         {
           "floor_added_to_deck": 1,
-          "id": "RELIC.CRACKED_CORE"
+          "id": "RELIC.RING_OF_THE_SNAKE"
         },
         {
           "floor_added_to_deck": 1,
-          "id": "RELIC.HEFTY_TABLET"
+          "id": "RELIC.PRECARIOUS_SHEARS"
         }
       ],
       "rng": {
         "counters": {
-          "rewards": 14,
+          "rewards": 0,
           "shops": 0,
           "transformations": 0
         },
-        "seed": 2927236531
+        "seed": 590277137
       },
       "unlock_state": {
         "encounters_seen": [
@@ -1646,7 +1633,7 @@
           "ENCOUNTER.PUNCH_OFF_EVENT_ENCOUNTER",
           "ENCOUNTER.SEAPUNK_NORMAL"
         ],
-        "number_of_runs": 181,
+        "number_of_runs": 178,
         "unlocked_epochs": [
           "COLORLESS1_EPOCH",
           "RELIC1_EPOCH",
@@ -1713,7 +1700,7 @@
   "rng": {
     "counters": {
       "up_front": 414,
-      "shuffle": 11,
+      "shuffle": 0,
       "unknown_map_point": 0,
       "combat_card_generation": 0,
       "combat_potion_generation": 0,
@@ -1721,139 +1708,139 @@
       "combat_energy_costs": 0,
       "combat_targets": 0,
       "monster_ai": 0,
-      "niche": 1,
+      "niche": 0,
       "combat_orbs": 0,
       "treasure_room_relics": 0
     },
-    "seed": "1VA32TXHSR"
+    "seed": "G0J7AWBV0R"
   },
-  "run_time": 141,
-  "save_time": 1777255815,
+  "run_time": 11,
+  "save_time": 1777254965,
   "schema_version": 16,
   "shared_relic_grab_bag": {
     "relic_id_lists": {
       "uncommon": [
-        "RELIC.GREMLIN_HORN",
-        "RELIC.STONE_CRACKER",
-        "RELIC.PEAR",
+        "RELIC.CANDELABRA",
+        "RELIC.PLANISPHERE",
+        "RELIC.JOSS_PAPER",
         "RELIC.ORNAMENTAL_FAN",
+        "RELIC.ORICHALCUM",
+        "RELIC.TINY_MAILBOX",
+        "RELIC.REPTILE_TRINKET",
+        "RELIC.HORN_CLEAT",
+        "RELIC.STONE_CRACKER",
+        "RELIC.GREMLIN_HORN",
         "RELIC.SPARKLING_ROUGE",
         "RELIC.BOWLER_HAT",
-        "RELIC.ORICHALCUM",
-        "RELIC.KUSARIGAMA",
-        "RELIC.VAMBRACE",
-        "RELIC.REPTILE_TRINKET",
-        "RELIC.PANTOGRAPH",
-        "RELIC.MERCURY_HOURGLASS",
-        "RELIC.LETTER_OPENER",
-        "RELIC.AKABEKO",
         "RELIC.PEN_NIB",
-        "RELIC.RIPPLE_BASIN",
-        "RELIC.PARRYING_SHIELD",
+        "RELIC.KUSARIGAMA",
         "RELIC.ETERNAL_FEATHER",
-        "RELIC.NUNCHAKU",
-        "RELIC.CANDELABRA",
-        "RELIC.PETRIFIED_TOAD",
-        "RELIC.MINIATURE_CANNON",
-        "RELIC.TINY_MAILBOX",
-        "RELIC.JOSS_PAPER",
+        "RELIC.LETTER_OPENER",
         "RELIC.LASTING_CANDY",
-        "RELIC.LUCKY_FYSH",
-        "RELIC.HORN_CLEAT",
+        "RELIC.PEAR",
         "RELIC.TUNING_FORK",
-        "RELIC.PLANISPHERE",
-        "RELIC.PERMAFROST"
+        "RELIC.MERCURY_HOURGLASS",
+        "RELIC.RIPPLE_BASIN",
+        "RELIC.NUNCHAKU",
+        "RELIC.PERMAFROST",
+        "RELIC.AKABEKO",
+        "RELIC.VAMBRACE",
+        "RELIC.PETRIFIED_TOAD",
+        "RELIC.PANTOGRAPH",
+        "RELIC.LUCKY_FYSH",
+        "RELIC.PARRYING_SHIELD",
+        "RELIC.MINIATURE_CANNON"
       ],
       "common": [
-        "RELIC.BAG_OF_MARBLES",
-        "RELIC.GORGET",
-        "RELIC.ODDLY_SMOOTH_STONE",
-        "RELIC.LANTERN",
         "RELIC.HAPPY_FLOWER",
-        "RELIC.BLOOD_VIAL",
-        "RELIC.RED_MASK",
+        "RELIC.BAG_OF_MARBLES",
+        "RELIC.MEAL_TICKET",
         "RELIC.REGAL_PILLOW",
         "RELIC.PENDULUM",
-        "RELIC.POTION_BELT",
-        "RELIC.BRONZE_SCALES",
-        "RELIC.BOOK_OF_FIVE_RINGS",
-        "RELIC.CENTENNIAL_PUZZLE",
+        "RELIC.LANTERN",
         "RELIC.ANCHOR",
-        "RELIC.WAR_PAINT",
+        "RELIC.BRONZE_SCALES",
+        "RELIC.VENERABLE_TEA_SET",
+        "RELIC.BLOOD_VIAL",
+        "RELIC.ODDLY_SMOOTH_STONE",
+        "RELIC.JUZU_BRACELET",
+        "RELIC.AMETHYST_AUBERGINE",
+        "RELIC.POTION_BELT",
+        "RELIC.WHETSTONE",
         "RELIC.STRAWBERRY",
         "RELIC.STRIKE_DUMMY",
-        "RELIC.JUZU_BRACELET",
+        "RELIC.WAR_PAINT",
         "RELIC.VAJRA",
         "RELIC.FESTIVE_POPPER",
-        "RELIC.MEAL_TICKET",
-        "RELIC.VENERABLE_TEA_SET",
+        "RELIC.GORGET",
+        "RELIC.CENTENNIAL_PUZZLE",
         "RELIC.BAG_OF_PREPARATION",
-        "RELIC.AMETHYST_AUBERGINE",
-        "RELIC.WHETSTONE"
+        "RELIC.RED_MASK",
+        "RELIC.BOOK_OF_FIVE_RINGS"
       ],
       "rare": [
+        "RELIC.TUNGSTEN_ROD",
+        "RELIC.UNSETTLING_LAMP",
         "RELIC.RAZOR_TOOTH",
         "RELIC.OLD_COIN",
-        "RELIC.GAMBLING_CHIP",
-        "RELIC.ART_OF_WAR",
-        "RELIC.CHANDELIER",
-        "RELIC.VEXING_PUZZLEBOX",
-        "RELIC.FROZEN_EGG",
         "RELIC.GAME_PIECE",
-        "RELIC.STURDY_CLAMP",
-        "RELIC.ICE_CREAM",
-        "RELIC.TOXIC_EGG",
-        "RELIC.SHOVEL",
-        "RELIC.BEATING_REMNANT",
-        "RELIC.POCKETWATCH",
-        "RELIC.SHURIKEN",
-        "RELIC.MOLTEN_EGG",
-        "RELIC.CAPTAINS_WHEEL",
-        "RELIC.GIRYA",
-        "RELIC.CLOAK_CLASP",
-        "RELIC.WHITE_BEAST_STATUE",
         "RELIC.WHITE_STAR",
-        "RELIC.KUNAI",
-        "RELIC.RAINBOW_RING",
-        "RELIC.MANGO",
-        "RELIC.LIZARD_TAIL",
-        "RELIC.BELLOWS",
-        "RELIC.STONE_CALENDAR",
         "RELIC.MUMMIFIED_HAND",
-        "RELIC.PRAYER_WHEEL",
-        "RELIC.TUNGSTEN_ROD",
-        "RELIC.INTIMIDATING_HELMET",
-        "RELIC.THE_COURIER",
-        "RELIC.UNSETTLING_LAMP",
+        "RELIC.GAMBLING_CHIP",
+        "RELIC.RAINBOW_RING",
+        "RELIC.FROZEN_EGG",
+        "RELIC.BEATING_REMNANT",
+        "RELIC.ART_OF_WAR",
         "RELIC.MEAT_ON_THE_BONE",
-        "RELIC.UNCEASING_TOP"
+        "RELIC.LIZARD_TAIL",
+        "RELIC.SHOVEL",
+        "RELIC.CLOAK_CLASP",
+        "RELIC.THE_COURIER",
+        "RELIC.CHANDELIER",
+        "RELIC.CAPTAINS_WHEEL",
+        "RELIC.TOXIC_EGG",
+        "RELIC.INTIMIDATING_HELMET",
+        "RELIC.KUNAI",
+        "RELIC.STURDY_CLAMP",
+        "RELIC.PRAYER_WHEEL",
+        "RELIC.ICE_CREAM",
+        "RELIC.SHURIKEN",
+        "RELIC.STONE_CALENDAR",
+        "RELIC.MOLTEN_EGG",
+        "RELIC.BELLOWS",
+        "RELIC.POCKETWATCH",
+        "RELIC.GIRYA",
+        "RELIC.WHITE_BEAST_STATUE",
+        "RELIC.MANGO",
+        "RELIC.UNCEASING_TOP",
+        "RELIC.VEXING_PUZZLEBOX"
       ],
       "shop": [
         "RELIC.DOLLYS_MIRROR",
-        "RELIC.RINGING_TRIANGLE",
-        "RELIC.LEES_WAFFLE",
-        "RELIC.BURNING_STICKS",
-        "RELIC.LAVA_LAMP",
-        "RELIC.BELT_BUCKLE",
-        "RELIC.GHOST_SEED",
-        "RELIC.CAULDRON",
-        "RELIC.TOOLBOX",
-        "RELIC.THE_ABACUS",
-        "RELIC.GNARLED_HAMMER",
-        "RELIC.SCREAMING_FLAGON",
         "RELIC.ROYAL_STAMP",
-        "RELIC.MINIATURE_TENT",
-        "RELIC.MEMBERSHIP_CARD",
-        "RELIC.PUNCH_DAGGER",
-        "RELIC.BREAD",
-        "RELIC.SLING_OF_COURAGE",
-        "RELIC.MYSTIC_LIGHTER",
-        "RELIC.ORRERY",
+        "RELIC.LAVA_LAMP",
+        "RELIC.CAULDRON",
         "RELIC.DINGY_RUG",
+        "RELIC.BELT_BUCKLE",
         "RELIC.WING_CHARM",
-        "RELIC.KIFUDA",
         "RELIC.CHEMICAL_X",
-        "RELIC.DRAGON_FRUIT"
+        "RELIC.SCREAMING_FLAGON",
+        "RELIC.BREAD",
+        "RELIC.MYSTIC_LIGHTER",
+        "RELIC.PUNCH_DAGGER",
+        "RELIC.ORRERY",
+        "RELIC.SLING_OF_COURAGE",
+        "RELIC.DRAGON_FRUIT",
+        "RELIC.BURNING_STICKS",
+        "RELIC.TOOLBOX",
+        "RELIC.MEMBERSHIP_CARD",
+        "RELIC.GHOST_SEED",
+        "RELIC.RINGING_TRIANGLE",
+        "RELIC.MINIATURE_TENT",
+        "RELIC.GNARLED_HAMMER",
+        "RELIC.THE_ABACUS",
+        "RELIC.LEES_WAFFLE",
+        "RELIC.KIFUDA"
       ],
       "event": [
         "RELIC.FRESNEL_LENS"
@@ -1864,19 +1851,15 @@
       ]
     }
   },
-  "start_time": 1777255674,
+  "start_time": 1777254954,
   "visited_map_coords": [
     {
       "col": 3,
       "row": 0
     },
     {
-      "col": 1,
+      "col": 0,
       "row": 1
-    },
-    {
-      "col": 1,
-      "row": 2
     }
   ],
   "win_time": 0

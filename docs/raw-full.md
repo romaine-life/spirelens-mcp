@@ -3,6 +3,7 @@
 HTTP API served by the SpireLensMcpBridge mod on `localhost:15526`. No authentication. Local use only.
 
 **Endpoints:**
+
 - `GET  /api/v1/singleplayer` — read current game state
 - `POST /api/v1/singleplayer` — perform a game action
 - `GET  /api/v1/multiplayer` — read multiplayer game state
@@ -740,7 +741,7 @@ Play a card from hand during combat.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `card_index` | int | Yes | 0-based index in hand |
 | `target` | string | For `AnyEnemy` cards | `entity_id` of the target enemy |
 
@@ -757,7 +758,7 @@ Use a potion from the potion belt.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `slot` | int | Yes | Potion slot index |
 | `target` | string | For `AnyEnemy` potions | `entity_id` of the target enemy |
 
@@ -772,7 +773,7 @@ Discard a potion to free up the slot. Use when potion slots are full and you nee
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `slot` | int | Yes | Potion slot index |
 
 **Errors:** Empty slot, out-of-range slot.
@@ -796,7 +797,7 @@ Select a card during in-combat hand selection (exhaust, discard, upgrade prompts
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `card_index` | int | Yes | Index in the selectable hand cards |
 
 ### `combat_confirm_selection`
@@ -818,7 +819,7 @@ Claim a reward from the rewards screen.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based reward index |
 
 Gold, potion, and relic rewards are claimed immediately. Card rewards open the `card_reward` screen.
@@ -834,7 +835,7 @@ Pick a card from the card reward selection screen.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `card_index` | int | Yes | 0-based card index |
 
 ### `skip_card_reward`
@@ -864,7 +865,7 @@ Choose an event option.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based index matching the option's `index` from state (locked options return an error) |
 
 Works for both regular events and Ancients (after dialogue ends).
@@ -888,7 +889,7 @@ Choose a rest site option (rest, smith, etc.).
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based index matching the option's `index` from state (disabled options return an error) |
 
 ### `shop_purchase`
@@ -900,7 +901,7 @@ Purchase a shop item.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based index in the flat items list |
 
 **Errors:** Not in shop, item sold out, not enough gold, inventory not ready.
@@ -914,7 +915,7 @@ Travel to a map node.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based index from `next_options` |
 
 ### `select_card`
@@ -926,10 +927,11 @@ Select a card in a card selection overlay.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based card index in the grid |
 
 **Behavior varies by screen type:**
+
 - Grid screens (transform, upgrade, select): toggles selection. When enough cards are selected, a preview may appear.
 - Choose-a-card screens (potions, effects): picks the card immediately.
 
@@ -952,6 +954,7 @@ Cancel or close the card selection overlay.
 ```
 
 **Behavior:**
+
 - If a preview is showing: cancels back to the selection grid.
 - For choose-a-card screens: clicks the skip button (if available).
 - Otherwise: closes the selection screen (if cancellation is allowed).
@@ -965,7 +968,7 @@ Open a bundle preview in the bundle selection screen.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based bundle index |
 
 ### `confirm_bundle_selection`
@@ -993,7 +996,7 @@ Pick a relic from the relic choice screen. Selection is immediate.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based relic index |
 
 ### `skip_relic_selection`
@@ -1013,7 +1016,7 @@ Claim a relic from an opened treasure chest.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `index` | int | Yes | 0-based relic index |
 
 ### `crystal_sphere_set_tool`
@@ -1025,7 +1028,7 @@ Switch divination tool in the Crystal Sphere minigame.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `tool` | string | Yes | `"big"` or `"small"` |
 
 ### `crystal_sphere_click_cell`
@@ -1037,7 +1040,7 @@ Reveal a cell in the Crystal Sphere.
 ```
 
 | Parameter | Type | Required | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `x` | int | Yes | Cell x-coordinate |
 | `y` | int | Yes | Cell y-coordinate |
 
@@ -1172,15 +1175,19 @@ Finish the Crystal Sphere minigame.
 ### Multiplayer-Only Actions
 
 **End turn (vote):**
+
 ```json
 { "action": "end_turn" }
 ```
+
 In multiplayer, this is a vote. The turn ends only when all players submit.
 
 **Undo end turn:**
+
 ```json
 { "action": "undo_end_turn" }
 ```
+
 Retract the end-turn vote before all players have committed.
 
 All other actions work identically to singleplayer.

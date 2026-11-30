@@ -78,4 +78,4 @@ Write-Host ""
 Write-Host "=== Build succeeded ===" -ForegroundColor Green
 Write-Host "To install, copy these files to <game_install>/mods/:"
 Write-Host "  $outDir\SpireLensMcpBridge.dll"
-Write-Host "  $scriptDir\mod_manifest.json  ->  mods\SpireLensMcpBridge.json"
+Write-Host "  $scriptDir\mod-manifest.json  ->  mods\SpireLensMcpBridge.json"
