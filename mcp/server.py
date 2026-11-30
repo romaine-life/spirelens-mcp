@@ -596,7 +596,7 @@ def _bundled_base_save_dir() -> Path:
     scenarios. The user-managed location (AppData or STS2_BASE_SAVE_DIR
     override) still wins when present, so locally-captured saves stay
     authoritative."""
-    return Path(__file__).resolve().parent / "base_saves"
+    return Path(__file__).resolve().parent / "base-saves"
 
 
 def _resolve_base_save_path(name: str) -> Path:
@@ -1489,7 +1489,7 @@ async def inspect_save(name: str, kind: str = "base") -> str:
     """Inspect a managed STS2 save and return a compact structured summary.
 
     Args:
-        name: Save name without extension, such as "base_ironclad".
+        name: Save name without extension, such as "base-ironclad".
         kind: "base" or "scenario".
     """
     try:
@@ -1539,7 +1539,7 @@ async def materialize_scenario_save(
     scope for direct save editing until separately proven.
 
     Args:
-        base_name: Base save name, such as "base_ironclad".
+        base_name: Base save name, such as "base-ironclad".
         scenario_name: Output scenario save name.
         deck: Optional complete replacement deck, as card ids without/with CARD.
         add_cards: Optional card ids to append to the deck.

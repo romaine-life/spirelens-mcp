@@ -164,7 +164,7 @@ public static partial class McpMod
             {
                 ["preferred_card_availability"] = "Materialize a deterministic scenario save with a small deck of real card ids.",
                 ["preferred_relic_availability"] = "Materialize relic scenarios with the relics/add_relics save fields using real relic ids from lookup_relic/list_relics.",
-                ["base_saves"] = new[] { "base_ironclad", "base_silent", "base_defect", "base_regent", "base_necrobinder" },
+                ["base_saves"] = new[] { "base-ironclad", "base-silent", "base-defect", "base-regent", "base-necrobinder" },
                 // No hardcoded encounter default. Capabilities used to advertise
                 // FUZZY_WURM_CRAWLER_WEAK as the normal_encounter_default, which
                 // led the test-plan LLM to pass that id verbatim into
@@ -386,7 +386,7 @@ public static partial class McpMod
                 safeForPlanning: false,
                 outputContract: "JSON with status ok, base, scenario, before/after summaries, bytes, sha256.",
                 commonFailures: new[] { "base save missing", "unsupported save shape", "invalid card/relic/encounter id" },
-                examples: new[] { "materialize_scenario_save(base_name=\"base_regent\", scenario_name=\"issue_78_make_it_so\", deck=[\"MAKE_IT_SO\",\"DEFEND_REGENT\",\"GATHER_LIGHT\",\"GLOW\"], max_energy=3)" }),
+                examples: new[] { "materialize_scenario_save(base_name=\"base-regent\", scenario_name=\"issue_78_make_it_so\", deck=[\"MAKE_IT_SO\",\"DEFEND_REGENT\",\"GATHER_LIGHT\",\"GLOW\"], max_energy=3)" }),
             BuildValidationTool(
                 "install_save_as_current",
                 "scenario_setup",
